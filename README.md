@@ -2,19 +2,25 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/imnotripper/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 [![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/imnotripper/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-# Penjual Kemarin — Cerita Pendek Terbaik untuk Animasi AI
+# Penjual Kemarin
 
-One short story (571 characters, in Indonesian) for the [make.fun bounty](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6): Lastri sells bottled yesterdays at the evening market, and a boy buys back the morning his mother still sang in the kitchen — then closes the bottle before the last note ends, to keep her for tomorrow.
+Cerita pendek berbahasa Indonesia (571 karakter) untuk animasi AI: di ujung Pasar Senja, Lastri menjual kemarin dalam botol kaca, dan seorang anak laki-laki menabung tiga bulan untuk membeli kembali pagi ketika ibunya masih bernyanyi di dapur. Lima ketukan ceritanya — lapak pasar, botol kecil, dapur, senandung selama satu menit, tangan yang menutup botol — adalah lima adegan yang bisa digambar shot demi shot.
 
 > Di ujung Pasar Senja, Lastri menjual kemarin dalam botol kaca: hujan kemarin, tawa pertama kemarin, pagi yang cerah kemarin. Seorang anak laki-laki datang dengan uang receh hasil menabung tiga bulan. "Aku mau beli kemarin pagi," katanya, "waktu Ibu masih bernyanyi di dapur." Lastri mengambil botol paling kecil, membungkusnya dengan koran bekas. Di rumah, anak itu membuka tutupnya pelan-pelan. Dapur dipenuhi senandung ibunya selama tepat satu menit. Sebelum nada terakhir habis, ia menutup botolnya kembali. "Untuk besok," bisiknya. "Supaya besok aku masih punya Ibu."
 
-Eight candidates were written and duelled against the judge's published brief (complete story, originality, earned emotion, shot-by-shot visual clarity, vivid character) plus the field-study bar: the 946-entry field clusters on lanterns, shadows, rain, paper boats, kites, balloons, fireflies, letters and grandmothers, so the winner's premise — bottled yesterdays — sits outside every one of those clusters. The turn costs the hero something (he gives up the song to save it), and the scenes — market stall, glass jars, newspaper wrap, a kitchen filling with humming for exactly one minute — are drawable frame by frame. The story stays tight at 571 characters instead of filling the 1000-character cap: resolved short-text forensics show winners are short, with one concrete image and one turn, and the tie-break favours fewer bytes.
+Cerita ini menang dari delapan kandidat dalam duel berpasangan: citra botol kemarinnya orisinal di tengah lapangan yang ramai dengan lentera, bayangan, dan perahu kertas, dan emosinya lahir dari perbuatan — anak itu menolak menghabiskan seluruh kenangan — bukan dari kalimat yang menjelaskan perasaan. Akhirannya mendarat karena menyimpan, bukan menghabiskan.
 
 ## Run locally
 
-```sh
-python3 main.py
-cat /output/entry.txt   # or set OUTPUT_DIR to choose the directory
+Writes `entry.txt` (the story plus a trailing newline) to the directory in
+`MAKEFUN_OUTPUT_DIR` or `OUTPUT_DIR`, defaulting to `/output` (the kit
+harness path — for a local run, set the variable):
+
+```bash
+OUTPUT_DIR=./out python3 main.py
+cat out/entry.txt
 ```
 
-`main.py` validates the story (1–1000 characters, not blank) and writes it to `<output>/entry.txt`.
+Requires Python 3 with only the standard library. The script validates the story before writing: valid UTF-8, 1–1000 characters, not blank.
+
+[Bounty page](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
